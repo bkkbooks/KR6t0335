@@ -1,0 +1,111 @@
+canonical_identifier: bkk:krp/KR6t0335/v1
+canonical_location: https://kanripo.org/bkk/KR6t0335/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0335_001.yaml, hash: 'sha256:825e239dda85d785fb79df13c00a38947fd9e7674e62423da2a719d5dce8fd47'}
+  - {seq: 2, filename: KR6t0335_002.yaml, hash: 'sha256:22fd2810b2d32602556d53207e73402d97d83c7876812e4aa27df4f85e033c2d'}
+  - {seq: 3, filename: KR6t0335_003.yaml, hash: 'sha256:cc9b63482d5df1f17c2953d0457918f250e28f8b072f40579475a9d635a82659'}
+  - {seq: 4, filename: KR6t0335_004.yaml, hash: 'sha256:35a9638a3bb6770c403d856d0676ef363c22bca378871616f9a038ae8cf114b9'}
+  - {seq: 5, filename: KR6t0335_005.yaml, hash: 'sha256:a9c77abd7037f960b3061b8e4564a4631cdf6b5f0b0b37253bd89c109d18e7f3'}
+  - {seq: 6, filename: KR6t0335_006.yaml, hash: 'sha256:90849111caa106950911d31b39acc8efc449b277bf089c1e6ae551b208a47e84'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0335_001.markers.yaml, hash: 'sha256:4dcbc93296c98714d68ca97fde5313dae9c0b62cdc0aae8441ca2cafe89784bd'}
+  - {seq: 2, role: markers, filename: assets/KR6t0335_002.markers.yaml, hash: 'sha256:e774447a259742b6ebc699ccfd4a22fd1884344e4d5b699f04a65cf19dbdbb64'}
+  - {seq: 3, role: markers, filename: assets/KR6t0335_003.markers.yaml, hash: 'sha256:73f91d73b772e8af0fb9a972c5a89828e4566e9c9973da1abfd141122509f096'}
+  - {seq: 4, role: markers, filename: assets/KR6t0335_004.markers.yaml, hash: 'sha256:88b7c9edcfe66a8732207caa9e6205a76a868e1aada486a8e1bd60a2290ca910'}
+  - {seq: 5, role: markers, filename: assets/KR6t0335_005.markers.yaml, hash: 'sha256:c3babf0073641f7a6cd3fca10e49ede0ed15cfea6bc0537f9a1bde1887c173a1'}
+  - {seq: 6, role: markers, filename: assets/KR6t0335_006.markers.yaml, hash: 'sha256:9c2616fd2b11ab7cbf42677c5691a5b5cfa52bcedd771ea9c3c97e41db09b058'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1274
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8184
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3155
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13984
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3722
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15235
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6t0335_T_006-0450b11.h.6
+    span:
+    - body
+    - 0
+    - 15235
+  label: 淨土宗要集卷之下
+  type: section
+  level: 2
+metadata:
+  title: 淨土宗要集
+  identifiers:
+    krp: KR6t0335
+    canon: T
+    vol: '83'
+    'no': '2629'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0335.xml
+  edition:
+    short: bkk
+hash: sha256:139b567c6e451db8e85be3f8cb6e4c01381a71740f7af0826cd45f63a1390da8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
